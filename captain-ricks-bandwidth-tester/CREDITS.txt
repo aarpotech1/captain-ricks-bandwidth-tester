@@ -1,0 +1,23 @@
+CREDITS — CAPTAIN RICK'S BANDWIDTH TESTER (BT)
+Every person and project whose work helped build her, named with
+what they gave and under what license. Nobody's work rides in her
+unnamed. (The Captain's acknowledgment law, Dec 23, 2026.)
+
+UPDATE +0.1 — NOTES & CREDITS UPDATE, December 23, 2026: her papers record this as the +0.1 Notes & Credits Update (no version number stood on her papers to bump).
+
+THE MAKERS
+  Captain Rick of AARPOTECH — design, direction, and the word on
+  every build. Sunny at the desk — build and papers. AARPOTECH's own
+  code rides under the license in this folder.
+
+BORROWINGS
+  No third-party code rides in her. The free driver and reference
+  links she names stand in DRIVER-LINKS.txt, each under its own
+  license, held by link.
+
+LANGUAGES & PLATFORMS — THANKED BY NAME
+  Python — the Python Software Foundation and the Python community
+  (python.org). Her core is written in Python.
+
+THE HOUSE'S OWN WORK
+  Her PERFORMANCE meter stands at the Captain's ruling — GREEN 400,000 / YELLOW 200,000 / RED under 100,000 — with the dial, the lights, and the sound to say so.

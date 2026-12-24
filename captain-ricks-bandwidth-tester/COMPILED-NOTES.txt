@@ -1,0 +1,17 @@
+THE CAPTAIN'S COMPILED NOTES — CAPTAIN RICK'S BANDWIDTH TESTER
+====================================================================
+Compiled and edited under the Captain's Notes Law (December 23,
+2026): "All my notes will be compiled and edited and accordingly
+distributed through each file." The Captain's own notes for this
+build, gathered from the loose note papers in this folder into
+one record, distributed with the build's papers. Each note stands
+under its own name below; the originals remain in the folder as
+the working papers. Credits and thanks for this build stand in
+CREDITS.txt in this folder.
+
+Compiled from:
+  (no loose note papers stood in this folder —
+   the Captain's notes for this build stand in its
+   README.txt, which is the build's own record)
+====================================================================
+
